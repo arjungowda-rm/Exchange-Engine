@@ -30,9 +30,9 @@ class Order{
         OrderSide side;
         OrderType type;
         OrderStatus status;
-        uint64_t timestamp;
+        uint64_t sequenceNumber;
     public:
-        Order(uint64_t orderID, int64_t price, uint64_t quantity, OrderSide side, OrderType type, uint64_t timestamp);
+        Order(uint64_t orderID, int64_t price, uint64_t quantity, OrderSide side, OrderType type, uint64_t sequenceNumber);
         uint64_t getOrderID() const;
         int64_t getPrice() const;
         uint64_t getOriginalQuantity() const;
@@ -40,7 +40,7 @@ class Order{
         OrderSide getSide() const;
         OrderType getType() const;
         OrderStatus getStatus() const;
-        uint64_t getTimestamp() const;
+        uint64_t getSequenceNumber() const;
 
         void execute(uint64_t quantity);
 };
